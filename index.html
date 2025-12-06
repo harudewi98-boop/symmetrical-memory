@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaktiStore - Topup BBC & Jasa Akun MLBB</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="logo">SaktiStore</a>
+            <nav class="nav-links">
+                <a href="#kategori" class="active">Kategori</a>
+                <a href="#">Cara Order</a>
+                <a href="#">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="hero-slider">
+            <div class="slider-container">
+                <div class="slide fade" style="background-image: url('https://via.placeholder.com/800x300?text=Event+AS+MLBB+1');">
+                    <div class="slide-text">
+                        <h3>Event Terbaru!</h3>
+                        <p>Dapatkan skin eksklusif di Advanced Server sekarang juga.</p>
+                    </div>
+                </div>
+                <div class="slide fade" style="background-image: url('https://via.placeholder.com/800x300?text=Event+AS+MLBB+2');">
+                    <div class="slide-text">
+                        <h3>Update Hero Baru</h3>
+                        <p>Coba hero terbaru sebelum rilis di Original Server.</p>
+                    </div>
+                </div>
+                <div class="slide fade" style="background-image: url('https://via.placeholder.com/800x300?text=Event+AS+MLBB+3');">
+                    <div class="slide-text">
+                        <h3>Diamond Gratis!</h3>
+                        <p>Ikuti event berhadiah ribuan Diamond Advanced Server.</p>
+                    </div>
+                </div>
+                 <div class="slide fade" style="background-image: url('https://via.placeholder.com/800x300?text=Event+AS+MLBB+4');">
+                    <div class="slide-text">
+                        <h3>Diskon Akun Level 20</h3>
+                        <p>Beli akun Advanced Server level 20 lebih murah!</p>
+                    </div>
+                </div>
+            </div>
+            <div class="dots-container">
+                </div>
+        </section>
+
+        <section id="kategori" class="category-selection">
+            <div class="category-card active" data-category="bbc">
+                <img src="https://via.placeholder.com/60x60?text=BBC" alt="BBC Icon">
+                <h4>Topup BBC</h4>
+            </div>
+            <div class="category-card" data-category="akun">
+                <img src="https://via.placeholder.com/60x60?text=AKUN" alt="Akun Icon">
+                <h4>Jasa Akun Advance Server</h4>
+            </div>
+        </section>
+        
+        <section class="product-list" id="product-bbc">
+            <h2 class="section-title">Topup BBC Advance Server</h2>
+            <div class="card-grid">
+                <div class="product-card" data-price="5000" data-item="Paket BOT 1.000 BBC">
+                    <div class="product-info">
+                        <h3>Paket BOT 1.000 BBC</h3>
+                        <p>Cepat dan Efisien</p>
+                    </div>
+                    <div class="product-action">
+                        <span class="price">Rp 5.000</span>
+                        <button class="buy-button" data-product="diamond">Beli Sekarang</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-price="25000" data-item="Paket New User 5.000 BBC">
+                    <div class="product-info">
+                        <h3>Paket New User 5.000 BBC</h3>
+                        <p>Untuk Pemain Baru</p>
+                    </div>
+                    <div class="product-action">
+                        <span class="price">Rp 25.000</span>
+                        <button class="buy-button" data-product="diamond">Beli Sekarang</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-price="50000" data-item="Paket Penguber Event 10.000 BBC">
+                    <div class="product-info">
+                        <h3>Paket Penguber Event 10.000 BBC</h3>
+                        <p>Kejar semua event!</p>
+                    </div>
+                    <div class="product-action">
+                        <span class="price">Rp 50.000</span>
+                        <button class="buy-button" data-product="diamond">Beli Sekarang</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-price="100000" data-item="Paket Anak Emak 20.000 BBC">
+                    <div class="product-info">
+                        <h3>Paket Anak Emak 20.000 BBC</h3>
+                        <p>Paling laris!</p>
+                    </div>
+                    <div class="product-action">
+                        <span class="price">Rp 100.000</span>
+                        <button class="buy-button" data-product="diamond">Beli Sekarang</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-price="500000" data-item="Paket Anak Montoon 100.000 BBC">
+                    <div class="product-info">
+                        <h3>Paket Anak Montoon 100.000 BBC</h3>
+                        <p>Sultan Advanced Server</p>
+                    </div>
+                    <div class="product-action">
+                        <span class="price">Rp 500.000</span>
+                        <button class="buy-button" data-product="diamond">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="product-list hidden" id="product-akun">
+            <h2 class="section-title">Jasa Pembuatan Akun Advance Server</h2>
+            <div class="card-grid">
+                <div class="product-card" data-price="2000" data-item="Akun Level 1 Advanced Server">
+                    <div class="product-info">
+                        <h3>Akun Level 1</h3>
+                        <p>Akun Fresh Baru</p>
+                    </div>
+                    <div class="product-action">
+                        <span class="price">Rp 2.000</span>
+                        <button class="buy-button" data-product="akun">Beli Sekarang</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-price="5000" data-item="Akun Level 3 Advanced Server">
+                    <div class="product-info">
+                        <h3>Akun Level 3</h3>
+                        <p>Siap untuk Event Awal</p>
+                    </div>
+                    <div class="product-action">
+                        <span class="price">Rp 5.000</span>
+                        <button class="buy-button" data-product="akun">Beli Sekarang</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-price="15000" data-item="Akun Level 20 Advanced Server">
+                    <div class="product-info">
+                        <h3>Akun Level 20</h3>
+                        <p>Langsung Main Rank!</p>
+                    </div>
+                    <div class="product-action">
+                        <span class="price">Rp 15.000</span>
+                        <button class="buy-button" data-product="akun">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 SaktiStore. All Rights Reserved. Dibuat dengan ❤️</p>
+        </div>
+    </footer>
+
+    <div id="modal-diamond" class="modal">
+        <div class="modal-content">
+            <span class="close-button" data-modal="modal-diamond">&times;</span>
+            <h2 id="modal-diamond-title">Beli: Paket BOT 1.000 BBC</h2>
+            <form id="form-diamond">
+                <input type="hidden" id="diamond-item" name="item">
+                <input type="hidden" id="diamond-price" name="price">
+                
+                <label for="diamond-id">Masukan User ID MLBB</label>
+                <input type="text" id="diamond-id" name="id" placeholder="Cth: 12345678" required>
+
+                <label for="diamond-server">Masukan Server ID</label>
+                <input type="text" id="diamond-server" name="server" placeholder="Cth: (2000)" required>
+
+                <label for="diamond-nickname">Nickname MLBB</label>
+                <input type="text" id="diamond-nickname" name="nickname" placeholder="Cth: SaktiGamer" required>
+                
+                <label for="diamond-wa">Nomor WhatsApp (Aktif)</label>
+                <input type="tel" id="diamond-wa" name="wa" placeholder="Cth: 62812xxxx" required>
+
+                <button type="submit" class="submit-button">Bayar Sekarang (via QRIS)</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="modal-akun" class="modal">
+        <div class="modal-content">
+            <span class="close-button" data-modal="modal-akun">&times;</span>
+            <h2 id="modal-akun-title">Beli: Akun Level 20 Advanced Server</h2>
+            <form id="form-akun">
+                <input type="hidden" id="akun-item" name="item">
+                <input type="hidden" id="akun-price" name="price">
+                
+                <label for="akun-nickname">Nickname yang Diinginkan</label>
+                <input type="text" id="akun-nickname" name="nickname" placeholder="Cth: SaktiPro" required>
+
+                <label for="akun-email">Gmail untuk Verifikasi Akun</label>
+                <input type="email" id="akun-email" name="email" placeholder="Cth: emailanda@gmail.com" required>
+
+                <label for="akun-hero">Hero Yang Di Pakai Untuk Leveling (Kosongkan jika Level 1)</label>
+                <input type="text" id="akun-hero" name="hero" placeholder="Cth: Layla, Miya">
+
+                <button type="submit" class="submit-button">Bayar Sekarang (via QRIS)</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="modal-qris" class="modal">
+        <div class="modal-content">
+            <span class="close-button" data-modal="modal-qris">&times;</span>
+            <h2>Pembayaran QRIS</h2>
+            <p>Silahkan scan QR Code di bawah untuk menyelesaikan pembayaran <strong id="qris-item-name"></strong> sebesar <strong id="qris-item-price"></strong>.</p>
+            <div class="qris-image-container">
+                <img id="qris-image" src="https://via.placeholder.com/300x300?text=SCAN+QRIS+DI+SINI" alt="QRIS Payment" data-whatsapp-link="">
+            </div>
+            <p class="small-text">Setelah pembayaran berhasil, klik tombol di bawah ini atau tutup pop-up.</p>
+            <button id="whatsapp-button" class="whatsapp-button">Konfirmasi ke WhatsApp Admin</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
